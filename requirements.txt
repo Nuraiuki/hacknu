@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+httpx
+phonenumbers
+rapidfuzz
+pandas
+openai
+numpy
